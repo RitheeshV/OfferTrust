@@ -1,0 +1,608 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - navigation "Primary navigation" [ref=e4]:
+      - link "OfferTrust home" [ref=e5] [cursor=pointer]:
+        - /url: "#home"
+        - img [ref=e7]
+        - generic [ref=e10]: OfferTrust
+      - generic [ref=e11]:
+        - link "Home" [ref=e12] [cursor=pointer]:
+          - /url: "#home"
+        - link "How it works" [ref=e13] [cursor=pointer]:
+          - /url: "#how"
+        - link "Features" [ref=e14] [cursor=pointer]:
+          - /url: "#features"
+        - link "Verify offer" [ref=e15] [cursor=pointer]:
+          - /url: "#verify"
+        - link "Transparency" [ref=e16] [cursor=pointer]:
+          - /url: "#salary"
+        - link "Fraud reports" [ref=e17] [cursor=pointer]:
+          - /url: "#reports"
+        - link "About" [ref=e18] [cursor=pointer]:
+          - /url: "#about"
+      - generic [ref=e19]:
+        - button "Switch to light theme" [ref=e20] [cursor=pointer]:
+          - img [ref=e21]
+        - button "Sign in" [ref=e27] [cursor=pointer]
+        - button "Get started" [ref=e28] [cursor=pointer]
+  - main [ref=e29]:
+    - region "Every job offer deserves to be trusted." [ref=e30]:
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - generic [ref=e34]: Recruitment trust infrastructure
+          - heading "Every job offer deserves to be trusted." [level=1] [ref=e36]
+          - paragraph [ref=e37]: One transparent platform to verify recruitment offers, detect document manipulation, protect salary information, and fight recruitment fraud.
+          - generic [ref=e38]:
+            - link "Verify an offer" [ref=e39] [cursor=pointer]:
+              - /url: "#verify"
+              - img [ref=e40]
+              - text: Verify an offer
+            - link "Explore the platform" [ref=e45] [cursor=pointer]:
+              - /url: "#how"
+              - text: Explore the platform
+              - img [ref=e46]
+          - generic "Platform principles" [ref=e48]:
+            - generic [ref=e49]:
+              - img [ref=e50]
+              - text: Browser-private analysis
+            - generic [ref=e54]:
+              - img [ref=e55]
+              - text: SHA-256 fingerprint
+            - generic [ref=e64]:
+              - img [ref=e65]
+              - text: Human review required
+        - generic [ref=e69]:
+          - generic "Animated offer verification scene" [ref=e70]
+          - generic [ref=e71]:
+            - img [ref=e78]
+            - button "Activate interactive 3D" [ref=e81] [cursor=pointer]
+          - generic [ref=e82]:
+            - generic [ref=e83]:
+              - generic [ref=e84]: Offer verification
+              - generic [ref=e85]:
+                - img [ref=e86]
+                - text: Secure session
+            - generic [ref=e89]:
+              - img [ref=e90]
+              - generic [ref=e93]:
+                - strong [ref=e94]: Senior_Engineer_Offer.pdf
+                - generic [ref=e95]: 2.4 MB · PDF document
+              - img [ref=e97]
+            - generic [ref=e101]:
+              - generic [ref=e102]:
+                - img [ref=e104]
+                - text: Fingerprint generated
+              - generic [ref=e106]:
+                - img [ref=e108]
+                - text: Duplicate check complete
+              - generic [ref=e110]:
+                - img [ref=e112]
+                - text: Human review required
+    - generic [ref=e115]:
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - text: The trust gap
+          - heading "Recruitment fraud starts with uncertainty." [level=2] [ref=e118]
+        - paragraph [ref=e119]: Job seekers often have no independent way to validate an offer, a recruiter, or a document before making consequential decisions.
+      - generic [ref=e120]:
+        - article [ref=e121]:
+          - generic [ref=e122]: "01"
+          - img [ref=e123]
+          - heading "Fake offer letters" [level=3] [ref=e125]
+          - paragraph [ref=e126]: Convincing documents can be created quickly and shared across channels.
+        - article [ref=e127]:
+          - generic [ref=e128]: "02"
+          - img [ref=e129]
+          - heading "Duplicate documents" [level=3] [ref=e133]
+          - paragraph [ref=e134]: Reused or lightly modified templates obscure the provenance of an offer.
+        - article [ref=e135]:
+          - generic [ref=e136]: "03"
+          - img [ref=e137]
+          - heading "Salary misrepresentation" [level=3] [ref=e140]
+          - paragraph [ref=e141]: Changing compensation details makes comparison and consent difficult.
+        - article [ref=e142]:
+          - generic [ref=e143]: "04"
+          - img [ref=e144]
+          - heading "Unverified recruiters" [level=3] [ref=e149]
+          - paragraph [ref=e150]: Identity, company affiliation and prior reports are difficult to evaluate.
+    - generic [ref=e152]:
+      - generic [ref=e153]:
+        - text: How it works
+        - heading "One verified workflow. No false certainty." [level=2] [ref=e154]
+        - paragraph [ref=e155]: OfferTrust separates automated screening from official verification and keeps every decision explainable.
+      - generic [ref=e156]:
+        - article [ref=e157]:
+          - generic [ref=e158]: "1"
+          - img [ref=e159]
+          - heading "Submit securely" [level=3] [ref=e162]
+          - paragraph [ref=e163]: Upload a PDF and add the offer details for local browser analysis.
+        - article [ref=e164]:
+          - generic [ref=e165]: "2"
+          - img [ref=e166]
+          - heading "Screen evidence" [level=3] [ref=e173]
+          - paragraph [ref=e174]: Generate a fingerprint, extract text and compare against demonstration records.
+        - article [ref=e175]:
+          - generic [ref=e176]: "3"
+          - img [ref=e177]
+          - heading "Review transparently" [level=3] [ref=e181]
+          - paragraph [ref=e182]: Receive a risk category and evidence that can be reviewed by a human.
+    - generic [ref=e184]:
+      - generic [ref=e185]:
+        - generic [ref=e186]:
+          - text: Unified trust ecosystem
+          - heading "Evidence before conclusions." [level=2] [ref=e187]
+        - paragraph [ref=e188]: Every feature is built around traceability, consent and human review.
+      - generic [ref=e189]:
+        - article [ref=e190]:
+          - img [ref=e192]
+          - heading "Document verification" [level=3] [ref=e196]
+          - paragraph [ref=e197]: Fingerprint PDFs and surface missing or inconsistent information.
+          - generic [ref=e198]:
+            - generic [ref=e199]: Document integrity
+            - strong [ref=e200]: Checked locally
+        - article [ref=e203]:
+          - img [ref=e205]
+          - heading "Duplicate detection" [level=3] [ref=e209]
+          - paragraph [ref=e210]: Compare exact hashes and normalized text similarity.
+        - article [ref=e211]:
+          - img [ref=e213]
+          - heading "Company screening" [level=3] [ref=e217]
+          - paragraph [ref=e218]: Organize recruiter and company evidence for review.
+        - article [ref=e219]:
+          - img [ref=e221]
+          - heading "Salary transparency" [level=3] [ref=e223]
+          - paragraph [ref=e224]: Compare consented, anonymous compensation demonstrations.
+        - article [ref=e225]:
+          - img [ref=e227]
+          - heading "Evidence reports" [level=3] [ref=e229]
+          - paragraph [ref=e230]: Capture neutral reports without automatic public blacklisting.
+    - generic [ref=e232]:
+      - generic [ref=e233]:
+        - generic [ref=e234]:
+          - text: Live demonstration
+          - heading "Screen an offer locally." [level=2] [ref=e235]
+        - paragraph [ref=e236]: Your file stays in this browser session. This is automated preliminary screening, not proof of fraud or official company verification.
+      - generic [ref=e237]:
+        - generic [ref=e238]:
+          - generic [ref=e239]:
+            - generic [ref=e240]:
+              - text: Offer details
+              - heading "Upload & analyse" [level=3] [ref=e241]
+            - generic [ref=e242]: Demo only
+          - generic [ref=e243] [cursor=pointer]:
+            - button "Choose a PDF offer letter PDF only · maximum 10 MB No file selected" [ref=e244]
+            - img [ref=e245]
+            - strong [ref=e248]: Choose a PDF offer letter
+            - generic [ref=e249]: PDF only · maximum 10 MB
+            - generic [ref=e250]: No file selected
+          - generic [ref=e251]:
+            - generic [ref=e252]:
+              - text: Company name
+              - textbox "Company name" [ref=e253]:
+                - /placeholder: Example Technologies
+            - generic [ref=e254]:
+              - text: Job title
+              - textbox "Job title" [ref=e255]:
+                - /placeholder: Software Engineer
+            - generic [ref=e256]:
+              - text: Recruiter email
+              - textbox "Recruiter email" [ref=e257]:
+                - /placeholder: recruiter@example.com
+            - generic [ref=e258]:
+              - text: Offered compensation
+              - textbox "Offered compensation" [ref=e259]:
+                - /placeholder: ₹12,00,000
+          - alert [ref=e260]
+          - button "Analyse offer" [ref=e261] [cursor=pointer]:
+            - img [ref=e262]
+            - text: Analyse offer
+        - complementary [ref=e267]:
+          - generic [ref=e268]:
+            - generic [ref=e269]:
+              - text: Screening result
+              - heading "Awaiting document" [level=3] [ref=e270]
+            - generic [ref=e271]: Not analysed
+          - generic [ref=e272]:
+            - img [ref=e274]
+            - paragraph [ref=e276]: Upload a PDF to begin transparent screening.
+    - generic [ref=e278]:
+      - generic [ref=e279]:
+        - generic [ref=e280]:
+          - text: Demonstration dashboard
+          - heading "Review operations at a glance." [level=2] [ref=e281]
+        - button "Export CSV" [ref=e282] [cursor=pointer]:
+          - img [ref=e283]
+          - text: Export CSV
+      - generic [ref=e286]:
+        - article [ref=e287]:
+          - generic [ref=e288]: Total submissions
+          - strong [ref=e289]: "5"
+          - generic [ref=e290]:
+            - img [ref=e291]
+            - text: Browser demo
+        - article [ref=e294]:
+          - generic [ref=e295]: Pending reviews
+          - strong [ref=e296]: "2"
+          - generic [ref=e297]: Human review
+        - article [ref=e298]:
+          - generic [ref=e299]: Verified records
+          - strong [ref=e300]: "1"
+          - generic [ref=e301]: Demonstration status
+        - article [ref=e302]:
+          - generic [ref=e303]: Duplicate alerts
+          - strong [ref=e304]: "1"
+          - generic [ref=e305]: Potential matches
+      - generic [ref=e306]:
+        - article [ref=e307]:
+          - generic [ref=e309]:
+            - text: Risk mix
+            - heading "Risk distribution" [level=3] [ref=e310]
+          - img "Doughnut chart of low, medium and high screening risk" [ref=e311]
+        - article [ref=e312]:
+          - generic [ref=e314]:
+            - text: Activity
+            - heading "Submission trend" [level=3] [ref=e315]
+          - img "Line chart of demonstration submissions" [ref=e316]
+      - generic [ref=e317]:
+        - generic [ref=e318]:
+          - generic [ref=e319]:
+            - img [ref=e320]
+            - searchbox "Search records" [ref=e323]
+          - group "Filter records" [ref=e324]:
+            - button "All" [ref=e325] [cursor=pointer]
+            - button "Pending" [ref=e326] [cursor=pointer]
+            - button "Verified" [ref=e327] [cursor=pointer]
+            - button "Flagged" [ref=e328] [cursor=pointer]
+            - button "Duplicate" [ref=e329] [cursor=pointer]
+        - table [ref=e331]:
+          - rowgroup [ref=e332]:
+            - row "Record Company Risk Status Submitted" [ref=e333]:
+              - columnheader "Record" [ref=e334]
+              - columnheader "Company" [ref=e335]
+              - columnheader "Risk" [ref=e336]
+              - columnheader "Status" [ref=e337]
+              - columnheader "Submitted" [ref=e338]
+          - rowgroup [ref=e339]:
+            - row "OT-DEMO-1001 Northstar Labs 18 Verified Nov 28" [ref=e340]:
+              - cell "OT-DEMO-1001" [ref=e341]
+              - cell "Northstar Labs" [ref=e342]
+              - cell "18" [ref=e343]
+              - cell "Verified" [ref=e344]:
+                - generic [ref=e345]: Verified
+              - cell "Nov 28" [ref=e346]
+            - row "OT-DEMO-1002 Aperture Systems 44 Pending Nov 27" [ref=e347]:
+              - cell "OT-DEMO-1002" [ref=e348]
+              - cell "Aperture Systems" [ref=e349]
+              - cell "44" [ref=e350]
+              - cell "Pending" [ref=e351]:
+                - generic [ref=e352]: Pending
+              - cell "Nov 27" [ref=e353]
+            - row "OT-DEMO-1003 Fictional Retail Group 72 Flagged Nov 26" [ref=e354]:
+              - cell "OT-DEMO-1003" [ref=e355]
+              - cell "Fictional Retail Group" [ref=e356]
+              - cell "72" [ref=e357]
+              - cell "Flagged" [ref=e358]:
+                - generic [ref=e359]: Flagged
+              - cell "Nov 26" [ref=e360]
+            - row "OT-DEMO-1004 Example Health Tech 36 Duplicate Nov 25" [ref=e361]:
+              - cell "OT-DEMO-1004" [ref=e362]
+              - cell "Example Health Tech" [ref=e363]
+              - cell "36" [ref=e364]
+              - cell "Duplicate" [ref=e365]:
+                - generic [ref=e366]: Duplicate
+              - cell "Nov 25" [ref=e367]
+            - row "OT-DEMO-1005 Cedar Digital 22 Pending Nov 24" [ref=e368]:
+              - cell "OT-DEMO-1005" [ref=e369]
+              - cell "Cedar Digital" [ref=e370]
+              - cell "22" [ref=e371]
+              - cell "Pending" [ref=e372]:
+                - generic [ref=e373]: Pending
+              - cell "Nov 24" [ref=e374]
+        - generic [ref=e375]:
+          - generic [ref=e376]: 5 records
+          - generic [ref=e377]:
+            - button "Previous page" [disabled] [ref=e378] [cursor=pointer]:
+              - img [ref=e379]
+            - generic [ref=e381]: Page 1
+            - button "Next page" [disabled] [ref=e382] [cursor=pointer]:
+              - img [ref=e383]
+    - generic [ref=e386]:
+      - generic [ref=e387]:
+        - text: Salary transparency
+        - heading "Compare context. Protect identity." [level=2] [ref=e388]
+        - paragraph [ref=e389]: Anonymous compensation demonstrations help candidates understand ranges without exposing personal information.
+        - generic [ref=e390]:
+          - img [ref=e392]
+          - generic [ref=e395]:
+            - strong [ref=e396]: Anonymous contribution consent
+            - paragraph [ref=e397]: Explicitly consent before this browser stores a fictional compensation contribution.
+          - switch "Grant anonymous contribution consent" [ref=e398] [cursor=pointer]
+        - button "Revoke local consent" [ref=e400] [cursor=pointer]
+      - generic [ref=e401]:
+        - generic [ref=e402]:
+          - generic [ref=e403]:
+            - text: Role
+            - combobox "Role" [ref=e404]:
+              - option "All roles" [selected]
+              - option "Software Engineer"
+              - option "Product Manager"
+              - option "Data Analyst"
+          - generic [ref=e405]:
+            - text: Industry
+            - combobox "Industry" [ref=e406]:
+              - option "All industries" [selected]
+              - option "Technology"
+              - option "Financial Services"
+              - option "Healthcare"
+        - generic [ref=e407]:
+          - generic [ref=e408]:
+            - generic [ref=e409]: Illustrative range
+            - strong [ref=e410]: ₹8.4L – ₹18.2L
+          - generic [ref=e411]:
+            - generic [ref=e412]: Sample contributions
+            - strong [ref=e413]: "12"
+        - img "Illustrative compensation distribution chart" [ref=e414]
+        - paragraph [ref=e415]: Sample data only. Not verified compensation records. Browser consent does not create legally enforceable production consent.
+    - generic [ref=e417]:
+      - generic [ref=e418]:
+        - generic [ref=e419]:
+          - text: Community evidence
+          - heading "Report concerns responsibly." [level=2] [ref=e420]
+        - paragraph [ref=e421]: Reports begin a review demonstration. They do not automatically blacklist a person or company.
+      - generic [ref=e422]:
+        - generic [ref=e423]:
+          - generic [ref=e425]:
+            - text: Evidence submission
+            - heading "Create a report" [level=3] [ref=e426]
+          - generic [ref=e427]:
+            - generic [ref=e428]:
+              - text: Company or recruiter name
+              - textbox "Company or recruiter name" [ref=e429]
+            - generic [ref=e430]:
+              - text: Report category
+              - combobox "Report category" [ref=e431]:
+                - option "Select category" [selected]
+                - option "Suspicious communication"
+                - option "Document inconsistency"
+                - option "Recruiter identity concern"
+                - option "Payment request"
+            - generic [ref=e432]:
+              - text: Description
+              - textbox "Description" [ref=e433]
+            - generic [ref=e434]:
+              - text: Evidence reference
+              - textbox "Evidence reference" [ref=e435]:
+                - /placeholder: Screenshot ID or document reference
+            - generic [ref=e436]:
+              - text: Related offer ID
+              - textbox "Related offer ID" [ref=e437]:
+                - /placeholder: Optional
+          - alert [ref=e438]
+          - button "Submit for review" [ref=e439] [cursor=pointer]
+        - complementary [ref=e440]:
+          - generic [ref=e441]:
+            - generic [ref=e442]:
+              - text: Local history
+              - heading "Recent reports" [level=3] [ref=e443]
+            - generic [ref=e444]: Fictional
+          - paragraph [ref=e446]: No reports submitted in this browser.
+    - generic [ref=e448]:
+      - generic [ref=e449]:
+        - generic [ref=e450]:
+          - text: Evidence-based register
+          - heading "Transparency with due process." [level=2] [ref=e451]
+        - paragraph [ref=e452]: All public entities below are fictional demonstration records with neutral review states.
+      - generic [ref=e453]:
+        - article [ref=e454]:
+          - generic [ref=e455]:
+            - heading "Example Outreach Collective" [level=3] [ref=e456]
+            - generic [ref=e457]: Under investigation
+          - generic [ref=e458]:
+            - generic [ref=e459]:
+              - term [ref=e460]: Category
+              - definition [ref=e461]: Identity concern
+            - generic [ref=e462]:
+              - term [ref=e463]: Evidence status
+              - definition [ref=e464]: Case review
+            - generic [ref=e465]:
+              - term [ref=e466]: Review date
+              - definition [ref=e467]: Nov 2026
+            - generic [ref=e468]:
+              - term [ref=e469]: Case reference
+              - definition [ref=e470]: CASE-DEMO-1
+            - generic [ref=e471]:
+              - term [ref=e472]: Appeal status
+              - definition [ref=e473]: Pending
+          - button "View response workflow" [ref=e474] [cursor=pointer]
+        - article [ref=e475]:
+          - generic [ref=e476]:
+            - heading "Fictional Hiring Network" [level=3] [ref=e477]
+            - generic [ref=e478]: Evidence verified
+          - generic [ref=e479]:
+            - generic [ref=e480]:
+              - term [ref=e481]: Category
+              - definition [ref=e482]: Payment request
+            - generic [ref=e483]:
+              - term [ref=e484]: Evidence status
+              - definition [ref=e485]: Multi-source review
+            - generic [ref=e486]:
+              - term [ref=e487]: Review date
+              - definition [ref=e488]: Oct 2026
+            - generic [ref=e489]:
+              - term [ref=e490]: Case reference
+              - definition [ref=e491]: CASE-DEMO-2
+            - generic [ref=e492]:
+              - term [ref=e493]: Appeal status
+              - definition [ref=e494]: Under appeal
+          - button "View response workflow" [ref=e495] [cursor=pointer]
+        - article [ref=e496]:
+          - generic [ref=e497]:
+            - heading "Demo Document Bureau" [level=3] [ref=e498]
+            - generic [ref=e499]: Dismissed
+          - generic [ref=e500]:
+            - generic [ref=e501]:
+              - term [ref=e502]: Category
+              - definition [ref=e503]: Template anomaly
+            - generic [ref=e504]:
+              - term [ref=e505]: Evidence status
+              - definition [ref=e506]: Insufficient
+            - generic [ref=e507]:
+              - term [ref=e508]: Review date
+              - definition [ref=e509]: Sep 2026
+            - generic [ref=e510]:
+              - term [ref=e511]: Case reference
+              - definition [ref=e512]: CASE-DEMO-3
+            - generic [ref=e513]:
+              - term [ref=e514]: Appeal status
+              - definition [ref=e515]: Closed
+          - button "View response workflow" [ref=e516] [cursor=pointer]
+    - generic [ref=e518]:
+      - generic [ref=e519]:
+        - text: Security centre
+        - heading "Privacy and integrity by design." [level=2] [ref=e520]
+      - generic [ref=e521]:
+        - generic "OfferTrust security architecture diagram" [ref=e522]:
+          - generic [ref=e523]:
+            - img [ref=e524]
+            - generic [ref=e528]: Document
+          - generic [ref=e530]:
+            - img [ref=e531]
+            - generic [ref=e536]: Local hash
+          - generic [ref=e539]: Browser record
+          - generic [ref=e541]:
+            - img [ref=e542]
+            - generic [ref=e546]: Human review
+        - generic [ref=e547]:
+          - article [ref=e548]:
+            - img [ref=e549]
+            - generic [ref=e558]:
+              - heading "SHA-256 fingerprinting" [level=3] [ref=e559]
+              - paragraph [ref=e560]: Detect exact file matches without uploading document contents to a service.
+          - article [ref=e561]:
+            - img [ref=e562]
+            - generic [ref=e565]:
+              - heading "Consent management" [level=3] [ref=e566]
+              - paragraph [ref=e567]: Store salary consent explicitly and provide a visible revoke action.
+          - article [ref=e568]:
+            - img [ref=e569]
+            - generic [ref=e574]:
+              - heading "Role concepts" [level=3] [ref=e575]
+              - paragraph [ref=e576]: Candidate, HR and administrator interfaces demonstrate role boundaries only.
+          - article [ref=e577]:
+            - img [ref=e578]
+            - generic [ref=e581]:
+              - heading "Explainable audit trail" [level=3] [ref=e582]
+              - paragraph [ref=e583]: Keep screening factors visible and avoid hidden decisive claims.
+    - generic [ref=e585]:
+      - generic [ref=e586]:
+        - generic [ref=e587]:
+          - text: Technology
+          - heading "Useful algorithms, clearly explained." [level=2] [ref=e588]
+        - paragraph [ref=e589]: Core data structures improve lookup, comparison and review prioritization.
+      - generic [ref=e590]:
+        - article [ref=e591]:
+          - text: SHA-256
+          - heading "Exact fingerprint" [level=3] [ref=e592]
+          - paragraph [ref=e593]: Determinant digest lookup.
+          - code [ref=e594]: O(n) time · O(1) digest cache
+        - article [ref=e595]:
+          - text: Hash Map
+          - heading "Fingerprint index" [level=3] [ref=e596]
+          - paragraph [ref=e597]: IndexedDB-backed record lookup.
+          - code [ref=e598]: Average O(1) lookup
+        - article [ref=e599]:
+          - text: Set
+          - heading "Unique tokens" [level=3] [ref=e600]
+          - paragraph [ref=e601]: Jaccard union/intersection.
+          - code [ref=e602]: O(a + b) time
+        - article [ref=e603]:
+          - text: Merge Sort
+          - heading "Dashboard sorting" [level=3] [ref=e604]
+          - paragraph [ref=e605]: Stable descending submission sort.
+          - code [ref=e606]: O(n log n) time
+        - article [ref=e607]:
+          - text: Binary Search
+          - heading "Sorted record lookup" [level=3] [ref=e608]
+          - paragraph [ref=e609]: Supports sorted ID and date lookup.
+          - code [ref=e610]: O(log n) time
+        - article [ref=e611]:
+          - text: Graph
+          - heading "Trust relationships" [level=3] [ref=e612]
+          - paragraph [ref=e613]: Models document–entity evidence links.
+          - code [ref=e614]: O(V + E) traversal
+        - article [ref=e615]:
+          - text: Priority Queue
+          - heading "Review queue" [level=3] [ref=e616]
+          - paragraph [ref=e617]: Highest-risk tasks can be surfaced first.
+          - code [ref=e618]: O(log n) push/pop
+        - article [ref=e619]:
+          - text: Trie
+          - heading "Entity autocomplete" [level=3] [ref=e620]
+          - paragraph [ref=e621]: Prefix lookup for recruiters and companies.
+          - code [ref=e622]: O(length) lookup
+    - generic [ref=e624]:
+      - generic [ref=e625]:
+        - text: Project innovation
+        - heading "Built for a transparent recruitment future." [level=2] [ref=e626]
+        - paragraph [ref=e627]: "OfferTrust reframes offer verification as an evidence workflow: automated screening highlights signals, while humans preserve context and due process."
+      - generic [ref=e628]:
+        - article [ref=e629]:
+          - strong [ref=e630]: "01"
+          - generic [ref=e631]:
+            - heading "Privacy first" [level=3] [ref=e632]
+            - paragraph [ref=e633]: Analysis starts inside the browser with no backend document transfer.
+        - article [ref=e634]:
+          - strong [ref=e635]: "02"
+          - generic [ref=e636]:
+            - heading "Explainable by default" [level=3] [ref=e637]
+            - paragraph [ref=e638]: Every indicator and result is visible rather than concealed inside a verdict.
+        - article [ref=e639]:
+          - strong [ref=e640]: "03"
+          - generic [ref=e641]:
+            - heading "Designed to scale" [level=3] [ref=e642]
+            - paragraph [ref=e643]: Indexed browser records demonstrate a path toward a governed review service.
+  - contentinfo [ref=e644]:
+    - generic [ref=e645]:
+      - generic [ref=e646]:
+        - link "OfferTrust" [ref=e647] [cursor=pointer]:
+          - /url: "#home"
+          - img [ref=e649]
+          - generic [ref=e652]: OfferTrust
+        - paragraph [ref=e653]: Transparent recruitment offer screening.
+      - generic [ref=e654]:
+        - strong [ref=e655]: Platform
+        - link "How it works" [ref=e656] [cursor=pointer]:
+          - /url: "#how"
+        - link "Verify offer" [ref=e657] [cursor=pointer]:
+          - /url: "#verify"
+        - link "Salary transparency" [ref=e658] [cursor=pointer]:
+          - /url: "#salary"
+      - generic [ref=e659]:
+        - strong [ref=e660]: Trust centre
+        - link "Security" [ref=e661] [cursor=pointer]:
+          - /url: "#security"
+        - link "Report fraud" [ref=e662] [cursor=pointer]:
+          - /url: "#reports"
+        - link "Evidence register" [ref=e663] [cursor=pointer]:
+          - /url: "#blacklist"
+      - generic [ref=e664]:
+        - strong [ref=e665]: Project
+        - link "About" [ref=e666] [cursor=pointer]:
+          - /url: "#about"
+        - link "Architecture" [ref=e667] [cursor=pointer]:
+          - /url: ./docs/architecture.md
+        - link "GitHub" [ref=e668] [cursor=pointer]:
+          - /url: https://github.com/
+    - generic [ref=e669]:
+      - generic [ref=e670]: © 2026 OfferTrust. IDEATHON demonstration.
+      - generic [ref=e671]:
+        - link "Privacy" [ref=e672] [cursor=pointer]:
+          - /url: "#privacy"
+        - link "Terms" [ref=e673] [cursor=pointer]:
+          - /url: "#terms"
+```

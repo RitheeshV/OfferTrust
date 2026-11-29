@@ -1,0 +1,89 @@
+@media (max-width: 1100px) {
+  .nav-links { gap: 0; }
+  .nav-link { padding-inline: 6px; font-size: 12px; }
+  .hero-layout { grid-template-columns: 52% 48%; }
+  .hero h1 { font-size: 58px; }
+  .problem-grid { grid-template-columns: repeat(2, 1fr); }
+  .stat-grid { grid-template-columns: repeat(2, 1fr); }
+  .technology-grid { grid-template-columns: repeat(2, 1fr); }
+  .security-layout { gap: 30px; }
+}
+
+@media (max-width: 860px) {
+  .container, .nav-shell { width: min(calc(100% - 32px), var(--container)); }
+  .section { padding: 78px 0; }
+  .nav-shell { gap: 10px; }
+  .nav-toggle { display: grid; width: 38px; height: 38px; place-items: center; margin-left: auto; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--text); }
+  .nav-toggle svg { width: 18px; }
+  .nav-links { display: none; position: absolute; top: 72px; left: 16px; right: 16px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-solid); box-shadow: var(--shadow); }
+  .nav-links.open { display: grid; }
+  .nav-link { padding: 11px; }
+  .nav-actions .sign-in, .nav-actions .button-primary { display: none; }
+  .hero { min-height: auto; }
+  .hero-layout { grid-template-columns: 1fr; padding-top: 64px; }
+  .hero-copy { padding-right: 0; }
+  .hero h1 { max-width: 700px; font-size: clamp(48px, 10vw, 68px); }
+  .hero-visual { height: 500px; margin-top: 20px; }
+  .verification-card { left: 10%; right: 10%; }
+  .section-heading { align-items: start; }
+  .process-grid, .verify-layout, .reports-layout, .salary-layout, .about-layout, .security-layout { grid-template-columns: 1fr; }
+  .feature-grid { grid-template-columns: repeat(2, 1fr); }
+  .feature-card, .feature-large, .feature-card:nth-child(4), .feature-card:nth-child(5), .feature-grid .feature-card:nth-child(2), .feature-grid .feature-card:nth-child(3) { grid-column: span 1; }
+  .feature-large { grid-row: span 1; min-height: 340px; }
+  .mini-panel { margin-top: 40px; }
+  .verify-layout { gap: 12px; }
+  .salary-layout { gap: 30px; }
+  .security-architecture { max-width: 650px; width: 100%; }
+  .about-layout { gap: 30px; }
+  .blacklist-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 2fr 1fr 1fr; }
+  .footer-grid > div:last-child { display: none; }
+}
+
+@media (max-width: 600px) {
+  .container, .nav-shell { width: min(calc(100% - 24px), var(--container)); }
+  .section { padding: 62px 0; }
+  .site-header, .nav-shell { height: 64px; }
+  .nav-links { top: 64px; }
+  .brand { font-size: 18px; }
+  .brand-mark { width: 31px; height: 31px; }
+  .hero-layout { padding-top: 45px; }
+  .hero h1 { font-size: clamp(42px, 14vw, 58px); letter-spacing: -3px; }
+  .hero-lede { font-size: 16px; }
+  .hero-actions { flex-direction: column; }
+  .hero-actions .button { width: 100%; }
+  .trust-strip { display: grid; gap: 8px; }
+  .hero-visual { height: 420px; }
+  .verification-card { left: 0; right: 0; bottom: 0; }
+  .verification-steps { grid-template-columns: 1fr; }
+  .verification-steps div:nth-child(3) { display: none; }
+  .section-heading { display: block; }
+  .section-heading h2 { font-size: 38px; }
+  .section-heading > p { margin-top: 14px; }
+  .problem-grid, .process-grid, .feature-grid, .stat-grid, .dashboard-layout, .blacklist-grid, .technology-grid { grid-template-columns: 1fr; }
+  .feature-card, .feature-card:nth-child(4), .feature-card:nth-child(5), .feature-grid .feature-card:nth-child(2), .feature-grid .feature-card:nth-child(3) { grid-column: span 1; }
+  .feature-large { min-height: 320px; }
+  .form-grid, .filter-row, .salary-summary { grid-template-columns: 1fr; }
+  .salary-summary div + div { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; padding-top: 10px; }
+  .record-toolbar { align-items: stretch; flex-direction: column; }
+  .search-box { width: 100%; }
+  .filter-tabs { overflow-x: auto; }
+  .dashboard-layout { gap: 8px; }
+  .chart-card { height: 280px; }
+  .reports-layout { gap: 10px; }
+  .security-architecture { grid-template-columns: 1fr 20px 1fr; grid-template-rows: 1fr 30px 1fr; }
+  .security-node { max-width: 120px; }
+  .security-architecture .security-node:nth-of-type(3) { grid-column: 1; grid-row: 3; }
+  .security-architecture .security-node:nth-of-type(5) { grid-column: 3; grid-row: 3; }
+  .security-architecture .security-line:nth-of-type(2) { grid-column: 2; grid-row: 3; }
+  .security-architecture .security-line:nth-of-type(3) { grid-column: 3; grid-row: 2; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-bottom { gap: 8px; flex-direction: column; }
+  .auth-dialog, .confirm-dialog { padding: 22px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

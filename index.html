@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="OfferTrust provides transparent, browser-based recruitment offer screening demonstrations.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+  <title>OfferTrust — Recruitment Offer Verification</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/responsive.css">
+  <link rel="stylesheet" href="./assets/css/animations.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="OfferTrust home">
+        <span class="brand-mark" aria-hidden="true"><i data-lucide="shield-check"></i></span>
+        <span>Offer<span>Trust</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <i data-lucide="menu"></i>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#how">How it works</a>
+        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link" href="#verify">Verify offer</a>
+        <a class="nav-link" href="#salary">Transparency</a>
+        <a class="nav-link" href="#reports">Fraud reports</a>
+        <a class="nav-link" href="#about">About</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch to light theme"><i data-lucide="sun"></i></button>
+        <button class="button button-ghost sign-in" type="button" data-auth-open="signin">Sign in</button>
+        <button class="button button-primary" type="button" data-auth-open="signup">Get started</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> Recruitment trust infrastructure</div>
+          <h1 id="hero-title">Every job offer deserves to be <span>trusted.</span></h1>
+          <p class="hero-lede">One transparent platform to verify recruitment offers, detect document manipulation, protect salary information, and fight recruitment fraud.</p>
+          <div class="hero-actions">
+            <a class="button button-primary button-large" href="#verify"><i data-lucide="scan-line"></i> Verify an offer</a>
+            <a class="button button-secondary button-large" href="#how">Explore the platform <i data-lucide="arrow-down"></i></a>
+          </div>
+          <div class="trust-strip" aria-label="Platform principles">
+            <span><i data-lucide="lock-keyhole"></i> Browser-private analysis</span>
+            <span><i data-lucide="fingerprint"></i> SHA-256 fingerprint</span>
+            <span><i data-lucide="user-check"></i> Human review required</span>
+          </div>
+        </div>
+        <div class="hero-visual reveal" id="hero-visual">
+          <canvas id="three-canvas" aria-label="Animated offer verification scene"></canvas>
+          <div class="scene-fallback" id="scene-fallback">
+            <div class="fallback-document">
+              <div class="fallback-header"></div><div></div><div></div><div class="fallback-wide"></div>
+              <div class="fallback-shield"><i data-lucide="shield-check"></i></div>
+            </div>
+            <button class="scene-enable" id="scene-enable" type="button">Activate interactive 3D</button>
+          </div>
+          <div class="verification-card">
+            <div class="verification-card-head">
+              <span>Offer verification</span><span class="secure-label"><i data-lucide="lock"></i> Secure session</span>
+            </div>
+            <div class="verification-file">
+              <i data-lucide="file-text"></i>
+              <div><strong>Senior_Engineer_Offer.pdf</strong><span>2.4 MB · PDF document</span></div>
+              <span class="verified-badge"><i data-lucide="check"></i></span>
+            </div>
+            <div class="scan-progress"><span></span></div>
+            <div class="verification-steps">
+              <div class="complete"><span><i data-lucide="check"></i></span> Fingerprint generated</div>
+              <div class="complete"><span><i data-lucide="check"></i></span> Duplicate check complete</div>
+              <div><span><i data-lucide="loader-circle"></i></span> Human review required</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="problem section" id="problem">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="section-kicker">The trust gap</span><h2>Recruitment fraud starts with uncertainty.</h2></div>
+          <p>Job seekers often have no independent way to validate an offer, a recruiter, or a document before making consequential decisions.</p>
+        </div>
+        <div class="problem-grid">
+          <article class="problem-card reveal"><span class="problem-index">01</span><i data-lucide="file-warning"></i><h3>Fake offer letters</h3><p>Convincing documents can be created quickly and shared across channels.</p></article>
+          <article class="problem-card reveal"><span class="problem-index">02</span><i data-lucide="files"></i><h3>Duplicate documents</h3><p>Reused or lightly modified templates obscure the provenance of an offer.</p></article>
+          <article class="problem-card reveal"><span class="problem-index">03</span><i data-lucide="badge-dollar-sign"></i><h3>Salary misrepresentation</h3><p>Changing compensation details makes comparison and consent difficult.</p></article>
+          <article class="problem-card reveal"><span class="problem-index">04</span><i data-lucide="user-x"></i><h3>Unverified recruiters</h3><p>Identity, company affiliation and prior reports are difficult to evaluate.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="solution section" id="how">
+      <div class="container">
+        <div class="section-heading centered reveal"><span class="section-kicker">How it works</span><h2>One verified workflow. No false certainty.</h2><p>OfferTrust separates automated screening from official verification and keeps every decision explainable.</p></div>
+        <div class="process-grid">
+          <article class="process-card reveal"><div class="process-number">1</div><i data-lucide="upload"></i><h3>Submit securely</h3><p>Upload a PDF and add the offer details for local browser analysis.</p></article>
+          <article class="process-card reveal"><div class="process-number">2</div><i data-lucide="scan-search"></i><h3>Screen evidence</h3><p>Generate a fingerprint, extract text and compare against demonstration records.</p></article>
+          <article class="process-card reveal"><div class="process-number">3</div><i data-lucide="clipboard-check"></i><h3>Review transparently</h3><p>Receive a risk category and evidence that can be reviewed by a human.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="container">
+        <div class="section-heading reveal"><div><span class="section-kicker">Unified trust ecosystem</span><h2>Evidence before conclusions.</h2></div><p>Every feature is built around traceability, consent and human review.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card feature-large reveal"><div class="feature-icon"><i data-lucide="file-check-2"></i></div><h3>Document verification</h3><p>Fingerprint PDFs and surface missing or inconsistent information.</p><div class="mini-panel"><span>Document integrity</span><strong>Checked locally</strong><div class="mini-bar"><span></span></div></div></article>
+          <article class="feature-card reveal"><div class="feature-icon"><i data-lucide="copy-check"></i></div><h3>Duplicate detection</h3><p>Compare exact hashes and normalized text similarity.</p></article>
+          <article class="feature-card reveal"><div class="feature-icon"><i data-lucide="building-2"></i></div><h3>Company screening</h3><p>Organize recruiter and company evidence for review.</p></article>
+          <article class="feature-card reveal"><div class="feature-icon"><i data-lucide="chart-no-axes-combined"></i></div><h3>Salary transparency</h3><p>Compare consented, anonymous compensation demonstrations.</p></article>
+          <article class="feature-card reveal"><div class="feature-icon"><i data-lucide="shield-alert"></i></div><h3>Evidence reports</h3><p>Capture neutral reports without automatic public blacklisting.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="verify section" id="verify">
+      <div class="container">
+        <div class="section-heading reveal"><div><span class="section-kicker">Live demonstration</span><h2>Screen an offer locally.</h2></div><p>Your file stays in this browser session. This is automated preliminary screening, not proof of fraud or official company verification.</p></div>
+        <div class="verify-layout">
+          <form class="verify-form panel reveal" id="verification-form" novalidate>
+            <div class="panel-head"><div><span class="panel-kicker">Offer details</span><h3>Upload & analyse</h3></div><span class="demo-pill">Demo only</span></div>
+            <label class="upload-zone" id="upload-zone" for="offer-file">
+              <input id="offer-file" name="offerFile" type="file" accept=".pdf,application/pdf">
+              <i data-lucide="cloud-upload"></i>
+              <strong>Choose a PDF offer letter</strong>
+              <span>PDF only · maximum 10 MB</span>
+              <b id="file-name">No file selected</b>
+            </label>
+            <div class="form-grid">
+              <label>Company name<input name="company" type="text" maxlength="120" placeholder="Example Technologies"></label>
+              <label>Job title<input name="jobTitle" type="text" maxlength="120" placeholder="Software Engineer"></label>
+              <label>Recruiter email<input name="email" type="email" maxlength="160" placeholder="recruiter@example.com"></label>
+              <label>Offered compensation<input name="compensation" type="text" maxlength="80" placeholder="₹12,00,000"></label>
+            </div>
+            <p class="form-error" id="verification-error" role="alert"></p>
+            <button class="button button-primary button-full" id="analyse-button" type="submit"><i data-lucide="scan-line"></i> Analyse offer</button>
+          </form>
+          <aside class="analysis-panel panel reveal" id="analysis-panel" aria-live="polite">
+            <div class="panel-head"><div><span class="panel-kicker">Screening result</span><h3>Awaiting document</h3></div><span class="risk-badge" id="risk-badge">Not analysed</span></div>
+            <div class="empty-analysis" id="empty-analysis"><div class="empty-radar"><i data-lucide="shield"></i></div><p>Upload a PDF to begin transparent screening.</p></div>
+            <div class="analysis-results" id="analysis-results" hidden>
+              <div class="risk-summary"><div class="risk-score" id="risk-score">0</div><div><strong>Screening risk</strong><span id="risk-category">Low</span></div></div>
+              <dl class="result-list">
+                <div><dt>Document fingerprint</dt><dd id="result-fingerprint">—</dd></div>
+                <div><dt>File validity</dt><dd id="result-validity">—</dd></div>
+                <div><dt>Duplicate status</dt><dd id="result-duplicate">—</dd></div>
+                <div><dt>Extracted information</dt><dd id="result-info">—</dd></div>
+              </dl>
+              <div><h4>Suspicious indicators</h4><ul id="result-indicators"></ul></div>
+              <p class="screening-disclaimer">Automated preliminary screening – not proof of fraud or official company verification. Human-review-required status.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard-section section" id="dashboard">
+      <div class="container">
+        <div class="section-heading reveal"><div><span class="section-kicker">Demonstration dashboard</span><h2>Review operations at a glance.</h2></div><button class="button button-secondary" id="export-csv" type="button"><i data-lucide="download"></i> Export CSV</button></div>
+        <div class="stat-grid">
+          <article class="stat-card reveal"><span>Total submissions</span><strong id="stat-total">0</strong><small><i data-lucide="trending-up"></i> Browser demo</small></article>
+          <article class="stat-card reveal"><span>Pending reviews</span><strong id="stat-pending">0</strong><small>Human review</small></article>
+          <article class="stat-card reveal"><span>Verified records</span><strong id="stat-verified">0</strong><small>Demonstration status</small></article>
+          <article class="stat-card reveal"><span>Duplicate alerts</span><strong id="stat-duplicates">0</strong><small>Potential matches</small></article>
+        </div>
+        <div class="dashboard-layout">
+          <article class="panel chart-card reveal"><div class="panel-head"><div><span class="panel-kicker">Risk mix</span><h3>Risk distribution</h3></div></div><canvas id="risk-chart" role="img" aria-label="Doughnut chart of low, medium and high screening risk"></canvas></article>
+          <article class="panel chart-card reveal"><div class="panel-head"><div><span class="panel-kicker">Activity</span><h3>Submission trend</h3></div></div><canvas id="activity-chart" role="img" aria-label="Line chart of demonstration submissions"></canvas></article>
+        </div>
+        <div class="panel record-panel reveal">
+          <div class="record-toolbar">
+            <label class="search-box"><i data-lucide="search"></i><input id="record-search" type="search" placeholder="Search records" aria-label="Search records"></label>
+            <div class="filter-tabs" id="record-filters" role="group" aria-label="Filter records"><button class="active" type="button" data-filter="All">All</button><button type="button" data-filter="Pending">Pending</button><button type="button" data-filter="Verified">Verified</button><button type="button" data-filter="Flagged">Flagged</button><button type="button" data-filter="Duplicate">Duplicate</button></div>
+          </div>
+          <div class="table-wrap"><table><thead><tr><th>Record</th><th>Company</th><th>Risk</th><th>Status</th><th>Submitted</th></tr></thead><tbody id="record-table"></tbody></table></div>
+          <div class="pagination"><span id="record-count">0 records</span><div><button type="button" id="page-prev" aria-label="Previous page"><i data-lucide="chevron-left"></i></button><span id="page-label">Page 1</span><button type="button" id="page-next" aria-label="Next page"><i data-lucide="chevron-right"></i></button></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="salary section" id="salary">
+      <div class="container salary-layout">
+        <div class="salary-copy reveal"><span class="section-kicker">Salary transparency</span><h2>Compare context. Protect identity.</h2><p>Anonymous compensation demonstrations help candidates understand ranges without exposing personal information.</p>
+          <div class="consent-card"><div class="consent-icon"><i data-lucide="shield-check"></i></div><div><strong>Anonymous contribution consent</strong><p>Explicitly consent before this browser stores a fictional compensation contribution.</p></div><button class="switch" id="salary-consent" type="button" role="switch" aria-checked="false" aria-label="Grant anonymous contribution consent"><span></span></button></div>
+          <button class="text-button" id="revoke-consent" type="button">Revoke local consent</button>
+        </div>
+        <div class="salary-tool panel reveal">
+          <div class="filter-row"><label>Role<select id="salary-role"><option value="All">All roles</option><option>Software Engineer</option><option>Product Manager</option><option>Data Analyst</option></select></label><label>Industry<select id="salary-industry"><option value="All">All industries</option><option>Technology</option><option>Financial Services</option><option>Healthcare</option></select></label></div>
+          <div class="salary-summary"><div><span>Illustrative range</span><strong id="salary-range">₹8.4L – ₹18.2L</strong></div><div><span>Sample contributions</span><strong id="salary-count">12</strong></div></div>
+          <canvas id="salary-chart" role="img" aria-label="Illustrative compensation distribution chart"></canvas>
+          <p class="data-note">Sample data only. Not verified compensation records. Browser consent does not create legally enforceable production consent.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="reports section" id="reports">
+      <div class="container">
+        <div class="section-heading reveal"><div><span class="section-kicker">Community evidence</span><h2>Report concerns responsibly.</h2></div><p>Reports begin a review demonstration. They do not automatically blacklist a person or company.</p></div>
+        <div class="reports-layout">
+          <form class="panel report-form reveal" id="report-form" novalidate>
+            <div class="panel-head"><div><span class="panel-kicker">Evidence submission</span><h3>Create a report</h3></div></div>
+            <div class="form-grid">
+              <label>Company or recruiter name<input name="entity" type="text" maxlength="120" required></label>
+              <label>Report category<select name="category" required><option value="">Select category</option><option>Suspicious communication</option><option>Document inconsistency</option><option>Recruiter identity concern</option><option>Payment request</option></select></label>
+              <label class="wide">Description<textarea name="description" maxlength="1000" rows="5" required></textarea></label>
+              <label>Evidence reference<input name="evidence" type="text" maxlength="160" placeholder="Screenshot ID or document reference"></label>
+              <label>Related offer ID<input name="offerId" type="text" maxlength="80" placeholder="Optional"></label>
+            </div>
+            <p class="form-error" id="report-error" role="alert"></p>
+            <button class="button button-primary button-full" type="submit">Submit for review</button>
+          </form>
+          <aside class="panel report-history reveal"><div class="panel-head"><div><span class="panel-kicker">Local history</span><h3>Recent reports</h3></div><span class="demo-pill">Fictional</span></div><div id="report-list"></div></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="blacklist section" id="blacklist">
+      <div class="container">
+        <div class="section-heading reveal"><div><span class="section-kicker">Evidence-based register</span><h2>Transparency with due process.</h2></div><p>All public entities below are fictional demonstration records with neutral review states.</p></div>
+        <div class="blacklist-grid" id="blacklist-grid"></div>
+      </div>
+    </section>
+
+    <section class="security section" id="security">
+      <div class="container">
+        <div class="section-heading centered reveal"><span class="section-kicker">Security centre</span><h2>Privacy and integrity by design.</h2></div>
+        <div class="security-layout">
+          <div class="security-architecture reveal" aria-label="OfferTrust security architecture diagram">
+            <div class="security-node"><i data-lucide="file-up"></i><span>Document</span></div><div class="security-line"></div><div class="security-node"><i data-lucide="binary"></i><span>Local hash</span></div><div class="security-line"></div><div class="security-node"><i data-lucide="database"></i><span>Browser record</span></div><div class="security-line"></div><div class="security-node"><i data-lucide="user-check"></i><span>Human review</span></div>
+          </div>
+          <div class="security-list">
+            <article class="reveal"><i data-lucide="fingerprint"></i><div><h3>SHA-256 fingerprinting</h3><p>Detect exact file matches without uploading document contents to a service.</p></div></article>
+            <article class="reveal"><i data-lucide="key-round"></i><div><h3>Consent management</h3><p>Store salary consent explicitly and provide a visible revoke action.</p></div></article>
+            <article class="reveal"><i data-lucide="users"></i><div><h3>Role concepts</h3><p>Candidate, HR and administrator interfaces demonstrate role boundaries only.</p></div></article>
+            <article class="reveal"><i data-lucide="scroll-text"></i><div><h3>Explainable audit trail</h3><p>Keep screening factors visible and avoid hidden decisive claims.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="algorithms section" id="technology">
+      <div class="container">
+        <div class="section-heading reveal"><div><span class="section-kicker">Technology</span><h2>Useful algorithms, clearly explained.</h2></div><p>Core data structures improve lookup, comparison and review prioritization.</p></div>
+        <div class="technology-grid" id="technology-grid"></div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-layout">
+        <div class="about-copy reveal"><span class="section-kicker">Project innovation</span><h2>Built for a transparent recruitment future.</h2><p>OfferTrust reframes offer verification as an evidence workflow: automated screening highlights signals, while humans preserve context and due process.</p></div>
+        <div class="about-values reveal"><article><strong>01</strong><div><h3>Privacy first</h3><p>Analysis starts inside the browser with no backend document transfer.</p></div></article><article><strong>02</strong><div><h3>Explainable by default</h3><p>Every indicator and result is visible rather than concealed inside a verdict.</p></div></article><article><strong>03</strong><div><h3>Designed to scale</h3><p>Indexed browser records demonstrate a path toward a governed review service.</p></div></article></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark"><i data-lucide="shield-check"></i></span><span>Offer<span>Trust</span></span></a><p>Transparent recruitment offer screening.</p></div>
+      <div><strong>Platform</strong><a href="#how">How it works</a><a href="#verify">Verify offer</a><a href="#salary">Salary transparency</a></div>
+      <div><strong>Trust centre</strong><a href="#security">Security</a><a href="#reports">Report fraud</a><a href="#blacklist">Evidence register</a></div>
+      <div><strong>Project</strong><a href="#about">About</a><a href="./docs/architecture.md">Architecture</a><a href="https://github.com/" rel="noopener">GitHub</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 OfferTrust. IDEATHON demonstration.</span><span><a href="#privacy">Privacy</a> <a href="#terms">Terms</a></span></div>
+  </footer>
+
+  <dialog class="auth-dialog" id="auth-dialog">
+    <button class="dialog-close" type="button" data-dialog-close aria-label="Close dialog"><i data-lucide="x"></i></button>
+    <div class="dialog-icon"><i data-lucide="shield-check"></i></div>
+    <h2 id="auth-title">Demo sign in</h2><p>This is a browser-only role demonstration, not secure authentication.</p>
+    <form id="auth-form">
+      <label>Name<input name="name" type="text" maxlength="80" required></label>
+      <label>Role<select name="role"><option>Candidate</option><option>HR</option><option>Administrator</option></select></label>
+      <button class="button button-primary button-full" type="submit">Continue as demo</button>
+    </form>
+  </dialog>
+
+  <dialog class="confirm-dialog" id="confirm-dialog"><h2 id="confirm-title">Confirm action</h2><p id="confirm-message"></p><div><button class="button button-secondary" type="button" data-confirm-cancel>Cancel</button><button class="button button-primary" type="button" data-confirm-ok>Confirm</button></div></dialog>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>
